@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/upi"
+        android:title="UPI Payment"/>
+
+    <item
+        android:id="@+id/credit"
+        android:title="Credit Card"/>
+
+    <item
+        android:id="@+id/debit"
+        android:title="Debit Card"/>
+
+    <item
+        android:id="@+id/netbanking"
+        android:title="Net Banking"/>
+
+    <item
+        android:id="@+id/qr"
+        android:title="QR code payment"/>
+
+</menu>
